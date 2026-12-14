@@ -34,16 +34,16 @@
   },
   "contact_card": {
     "title": "Coordonnées",
-    "label_address":     "Adresse",
-    "label_email":       "Email",
+    "label_address": "2704 boulevard De La Concorde Est.",
+    "label_email": "Email",
     "label_appointment": "Rendez-vous",
-    "appointment_text":  "La contacter sur Instagram",
-    "label_instagram":   "Instagram",
-    "label_tiktok":      "TikTok"
+    "appointment_text": "Veuillez cliquer sur réservé RDV",
+    "label_instagram": "Instagram",
+    "label_tiktok": "TikTok"
   },
   "appointment_card": {
     "title": "Prendre rendez-vous",
-    "description": "Réservez votre créneau directement en ligne — choisissez votre service, votre date et votre heure. Confirmation immédiate par courriel.",
+    "description": "Réservez votre créneau directement en ligne — choisissez votre service, votre date et votre heure. Confirmation immédiate par courriel, une fois le dépôt reçu.",
     "button_text": "✠ Réserver un rendez-vous"
   }
 }
